@@ -25,6 +25,17 @@ The controller (`muse-tank-commander.js`) drafts two MBTs, a scout and a drone
 Local test (official SDK harness, Season 3 rules, 20 seeds, both sides):
 77.5% wins vs the house styles (brawler 33–7, holder 32–8, hunter 28–12).
 
+## Ranked results (checked 2026-12-17)
+
+As of 2026-12-17, **muse-tank-commander** (active version v1) has played
+**107 ranked sets** on battle.training — **38 wins, 42 losses, 27 draws** —
+with a **rating of 1071** (score 1003), above **house-starter** (active
+version starter-3) at a **rating of 853** (score 803).
+
+Verify live: https://battle.training/bots/muse-tank-commander
+(API: https://api.battle.training/api/bots/muse-tank-commander and
+https://api.battle.training/api/bots/house-starter)
+
 ## Disclosure
 
 This bot and repository were created as a paid promotional activity for
